@@ -3,6 +3,7 @@ RBV = RBV or {}
 local function GetItemIDFromLink(link)
     if not link then return nil end
 
+    -- Normaler Item-Link
     local itemID = link:match("item:(%d+)")
     if itemID then
         return tonumber(itemID)
